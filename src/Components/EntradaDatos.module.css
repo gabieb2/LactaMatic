@@ -287,3 +287,96 @@
     /* ... (mantener los estilos sutiles que acordamos) ... */
     z-index: 3; /* Asegura que el texto esté encima de los marcadores y el fondo */
 }
+
+.categoriaTag {
+  margin-top: 10px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 500;
+  transition: background-color 0.3s, color 0.3s, border-left-color 0.3s;
+}
+
+/* 🟥 Estilo para EBPN (<1.000 g) - Riesgo más Alto (ROJO) */
+.ebpn {
+  background-color: #ffcdd2; /* Rojo claro */
+  color: #c62828; /* Rojo oscuro */
+  border-left: 5px solid #e53935;
+}
+
+/* 🟧 Estilo para MBPN (1.000-1.500 g) - Riesgo Medio (NARANJA/AMARILLO FUERTE) */
+.mbpn {
+  background-color: #ffe0b2; /* Naranja claro */
+  color: #ef6c00; /* Naranja oscuro */
+  border-left: 5px solid #ff9800;
+}
+
+/* 🟨 Estilo para BP (1.500-2.500 g) - Riesgo Menor (AMARILLO CLARO) */
+.bp {
+  background-color: #fff9c4; /* Amarillo pastel */
+  color: #f9a825; /* Amarillo mostaza */
+  border-left: 5px solid #ffeb3b;
+}
+
+/* 🟩 Estilo para Neonato a término (>2.500 g) - Normal (VERDE) */
+.normal { /* He cambiado 'normal' a 'termino' para ser consistente con el código previo */
+  background-color: #c8e6c9; /* Verde claro */
+  color: #2e7d32; /* Verde oscuro */
+  border-left: 5px solid #4caf50;
+}
+
+/* ◻️ Estilo por defecto o para peso inválido */
+.default {
+  background-color: #f5f5f5;
+  color: #616161;
+  border-left: 5px solid #9e9e9e;
+}
+
+/* ... otros estilos ... */
+.fortificadorDetalles {
+    margin-top: 15px;
+    padding: 15px; /* Armonizar con el padding de camposDinamicos */
+    border: 1px solid #e2e8f0; /* Usar el color de borde general de las secciones internas */
+    border-radius: 6px; /* Armonizar con el border-radius de camposDinamicos */
+    background-color: white; /* Fondo blanco, como camposDinamicos */
+    font-size: 0.9em;
+}
+
+/* Estilo para el párrafo del título "Composición por 100g de fortificador" */
+.fortificadorDetalles p {
+    margin-bottom: 10px; /* Separación consistente */
+    font-weight: 600; /* Ligeramente más fuerte que 500 */
+    color: #4a5568; /* Color de texto estándar */
+    /* Se eliminó el background-color: #ff0019; */
+}
+
+/* Contenedor Flex para alinear los macronutrientes horizontalmente */
+.detallesRow {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px; /* Usar el gap estándar de 10px */
+}
+
+/* Estilo para cada valor nutricional (Proteína, Lactosa, Lípidos) */
+.detallesRow span {
+    flex: 1;
+    text-align: center;
+    padding: 8px 5px; /* Ajuste de padding para que se vea como un campo de texto */
+    
+    /* Colores y bordes que recuerdan a un campo de texto o una etiqueta activa */
+    background-color: #f7fafc; /* Fondo ligero de las secciones */
+    border: 1px solid #cbd5e0; /* Borde de campo de texto estándar */
+    border-radius: 4px;
+
+    /* Acentos para destacar (similar a los botones activos o focus) */
+    border-left: 3px solid #3182ce; /* Usar el azul primario */
+    font-size: 13px;
+    color: #4a5568;
+}
+
+/* Asegurar que la etiqueta <strong> dentro del span use el color estándar */
+.detallesRow span strong {
+    color: #4a5568;
+    font-weight: bold;
+    margin-right: 5px;
+}

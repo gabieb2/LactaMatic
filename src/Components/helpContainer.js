@@ -15,8 +15,10 @@ function helpContainer() {
         <section id="Disclaimer">
           <p className={styles.ayudaDisclaimer}>
           <h3 className={styles.ayudaTitulo}>Advertencia</h3>
-            Esta herramienta está destinada únicamente a profesionales de la salud. No debe ser utilizada como un sustituto del juicio clínico.
-            El uso de esta herramienta debe ser complementado con la evaluación clínica del paciente y la consideración de las características individuales de cada caso.
+            Esta herramienta está destinada únicamente a profesionales de la salud debidamente habilitados. El acceso y utilización de esta herramienta implica que el usuario posee la formación, competencias y licencias necesarias para interpretar la información presentada.
+            La aplicación funciona como un sistema de apoyo a la toma de decisiones clínicas y no reemplaza el juicio clínico, la experiencia ni la evaluación directa del paciente realizada por un profesional de la salud.
+            La información, estimaciones, sugerencias o cálculos generados por esta aplicación se basan en los datos ingresados por el usuario y en algoritmos internos que pueden estar sujetos a errores, incertidumbre o limitaciones técnicas.
+La aplicación no garantiza exactitud diagnóstica ni terapéutica y no debe ser utilizada como única fuente para la toma de decisiones.
           </p>
           
 
