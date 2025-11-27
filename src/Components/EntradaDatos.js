@@ -120,7 +120,7 @@ function EntradaDatos() {
                         <div className={styles.camposDinamicos}>
                             <p className={styles.inputSubtitle}>Por favor indique los valores de nutrición paraenteral diaria</p>
                             <div className={styles.inputRow}>
-                                <label>Proteína:</label>
+                                <label>Aminoácidos:</label>
                                 <input
                                     type="number"
                                     step="0.01"
@@ -131,7 +131,7 @@ function EntradaDatos() {
                                 <span>g/100ml</span>
                             </div>
                             <div className={styles.inputRow}>
-                                <label>Lactosa:</label>
+                                <label>Carbohidratos (Glucosa):</label>
                                 <input
                                     type="number"
                                     step="0.01"

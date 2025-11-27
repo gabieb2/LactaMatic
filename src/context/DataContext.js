@@ -10,9 +10,12 @@ export const DataProvider = ({ children }) => {
   useEffect(() => {
     const loadData = async () => {
       try {
-        const sheetId = "1DRCYIAQQxe146zQ35EhFtomb4sI-S3HVjecJtrVJJcQ";
+        const sheetId = process.env.NEXT_PUBLIC_SHEET_ID;
+        
+        const apiKey = process.env.NEXT_PUBLIC_GOOGLE_SHEETS_API_KEY;
+        console.log("Sheet ID leído:", sheetId);
+        console.log("API Key leído:", apiKey ? "OK (no mostrar valor completo)" : "ERROR: Clave no leída");
         const range = "Fortificadores!A1:E10";
-        const apiKey = "AIzaSyDBPlvNl-Paf3sGM0ka265L_ALEUbiWLmM";
         const data = await fetchGoogleSheetsData(sheetId, range, apiKey);
         setFortificador(data);
       } catch (err) {
